@@ -1,5 +1,5 @@
 # Kubernetes Web Application Deployment
-
+<img width="1000" height="600" alt="CICD-Tools Image" src="https://github.com/user-attachments/assets/d228f5b9-e96c-4552-a708-8e7a22219c62" />
 ## Project Overview
 
 This project demonstrates deployment of a Dockerized web application on DigitalOcean Kubernetes (DOKS) using Kubernetes orchestration, load balancing, and horizontal pod autoscaling.
